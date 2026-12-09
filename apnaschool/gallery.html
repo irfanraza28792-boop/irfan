@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Greenfield Public School | Gallery</title>
+  <meta name="description" content="Photo gallery of campus life, events and activities at Greenfield Public School.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="hx-top">
+    <div class="hx-wrap">
+      
+      <div class="hx-top-right">
+        <div class="hx-socials">
+          <a href="https://youtube.com/@kbr2158?si=VtLkeJAfmrNiEQDB" target="_blank" rel="noopener" aria-label="YouTube" class="yt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22.5 6.4a2.8 2.8 0 0 0-2-2C18.9 4 12 4 12 4s-6.9 0-8.5.4a2.8 2.8 0 0 0-2 2A29 29 0 0 0 1 12a29 29 0 0 0 .5 5.6 2.8 2.8 0 0 0 2 2C5.1 20 12 20 12 20s6.9 0 8.5-.4a2.8 2.8 0 0 0 2-2A29 29 0 0 0 23 12a29 29 0 0 0-.5-5.6z"/><path d="M9.75 15l5.75-3-5.75-3z"/></svg></a>
+          <a href="https://www.facebook.com/share/19uCWQhrn3/" target="_blank" rel="noopener" aria-label="Facebook" class="fb"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a href="https://wa.me/918170992553" target="_blank" rel="noopener" aria-label="WhatsApp" class="wa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.65-4.9A8.5 8.5 0 1 1 8 19.4z"/><path d="M9 9.5c.3 2.2 2.3 4.2 4.5 4.5l1.3-1.3-1.8-1-.8.6a3 3 0 0 1-1.5-1.5l.6-.8-1-1.8z"/></svg></a>
+          <a href="https://www.instagram.com/irfan___xr7?avpt=MWZ3YnhvZWsyaGRqYg==" target="_blank" rel="noopener" aria-label="Instagram" class="ig"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.6" cy="6.4" r=".6" fill="currentColor"/></svg></a>
+        </div>
+        <a href="gallery.html" class="hx-tour"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 4v6h-6M1 20v-6h6"/><path d="M3.5 9a9 9 0 0 1 14.9-3.4L23 10M1 14l4.6 4.4A9 9 0 0 0 20.5 15"/></svg></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== HEADER: big logo on the left, uppercase menu with dividers on the right ===== -->
+  <header class="site-header hx-header">
+    <div class="hx-wrap hx-nav">
+      <a href="index.html" class="hx-logo" aria-label="Greenfield Public School home">
+        <span class="hx-crest">🎓</span>
+        <span class="hx-name"><strong>GREENFIELD <em>PUBLIC SCHOOL</em></strong><small>Affiliated to CBSE &middot; Nursery to Class 12</small></span>
+      </a>
+      <button class="menu-btn" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <nav id="nav-links">
+        <a href="index.html">Home</a>
+        <div class="dropdown">
+          <a href="about.html" class="drop-toggle">About</a>
+          <div class="dropdown-menu">
+            <a href="about.html">Our Story</a>
+            <a href="history.html">History</a>
+            <a href="facilities.html">Facilities</a>
+          </div>
+        </div>
+        <div class="dropdown">
+          <a href="academics.html" class="drop-toggle">Academics</a>
+          <div class="dropdown-menu">
+            <a href="academics.html#classes">Classes &amp; Subjects</a>
+            <a href="academics.html#activities">Co-Curricular Activities</a>
+            <a href="academics.html#calendar">Academic Calendar</a>
+          </div>
+        </div>
+        <div class="dropdown">
+          <a href="admissions.html" class="drop-toggle">Admissions</a>
+          <div class="dropdown-menu">
+            <a href="admissions.html#overview">Admission Overview</a>
+            <a href="admissions.html#enquiry">Enquiry Form</a>
+          </div>
+        </div>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+
+  
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <h1>Gallery</h1>
+        <p>Smiles, celebrations and everyday moments at Greenfield</p>
+      </div>
+    </section>
+
+    <!-- ===== GALLERY =====
+         HOW TO EDIT:
+         - Each photo is one <figure> block.
+         - src="images/..."  -> your file name (spelling and .jpg must match exactly)
+         - alt="..."         -> short description of the photo (for accessibility)
+         - <figcaption>      -> the cute caption shown under the photo
+         - data-category     -> events, campus, classroom or fun (decides which filter button shows it)
+         - To add a photo, copy one whole <figure>...</figure> block and paste it below. -->
+    <section class="section gallery-section">
+      <div class="container">
+
+        <!-- Filter buttons: data-filter must match a data-category below -->
+        
+        <div class="filters">
+          <button class="filter-btn active" data-filter="all"> All</button>
+          <button class="filter-btn" data-filter="events"> Events</button>
+          <button class="filter-btn" data-filter="campus"> Campus</button>
+          <button class="filter-btn" data-filter="classroom"> Classroom</button>
+          <button class="filter-btn" data-filter="fun"> Fun &amp; Sports</button>
+        </div>
+        <p class="photo-count" id="photo-count"></p>
+
+        <div class="photo-grid">
+          <figure data-category="campus">
+            <div class="thumb"><img src="images/college.JPG" alt="Our school campus" loading="lazy"><span class="zoom">💐</span></div>
+            <figcaption>Our Beautiful Campus</figcaption>
+          </figure>
+          <figure data-category="events">
+            <div class="thumb"><img src="images/kids2.jpg" alt="Students at annual day" loading="lazy"><span class="zoom">💐</span></div>
+            <figcaption>Annual Day Joy</figcaption>
+          </figure>
+          <figure data-category="fun">
+            <div class="thumb"><img src="images/kids3.jpg" alt="Students on sports day" loading="lazy"><span class="zoom">💐</span></div>
+            <figcaption>Sports Day Champions</figcaption>
+          </figure>
+          <figure data-category="events">
+            <div class="thumb"><img src="images/kids4.jpg" alt="Students in the science exhibition" loading="lazy"><span class="zoom">💐</span></div>
+            <figcaption>Little Scientists</figcaption>
+          </figure>
+          <figure data-category="classroom">
+            <div class="thumb"><img src="images/kids5.jpg" alt="Students learning together" loading="lazy"><span class="zoom">💐</span></div>
+            <figcaption>Learning Together</figcaption>
+          </figure>
+          <figure data-category="classroom">
+            <div class="thumb"><img src="images/kids6.jpg" alt="Students during an art activity" loading="lazy"><span class="zoom">💐</span></div>
+            <figcaption>Creative Minds</figcaption>
+          </figure>
+          <figure data-category="fun">
+            <div class="thumb"><img src="images/kids7.jpg" alt="Students at play" loading="lazy"><span class="zoom">💐</span></div>
+            <figcaption>Playground Fun</figcaption>
+          </figure>
+          <figure data-category="classroom">
+            <div class="thumb"><img src="images/kids8.jpg" alt="Classroom activity" loading="lazy"><span class="zoom">💐</span></div>
+            <figcaption>Happy Classroom</figcaption>
+          </figure>
+          <figure data-category="events">
+            <div class="thumb"><img src="images/kids9.JPG" alt="Students at a school event" loading="lazy"><span class="zoom">💐</span></div>
+            <figcaption>Celebration Time</figcaption>
+          </figure>
+        </div>
+
+        <!-- Visit us box -->
+        <div class="visit-cta">
+          <h3>Come and see Greenfield for yourself</h3>
+          <p>Visit our campus, meet our teachers and see where your child will learn and grow.</p>
+          <a href="contact.html" class="btn">Book a Campus Visit</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== PHOTO VIEWER (popup with next/previous) ===== -->
+  <div class="photo-lightbox" id="photo-lightbox" role="dialog" aria-label="Photo viewer">
+    <button class="lb-close" aria-label="Close">&times;</button>
+    <button class="lb-nav lb-prev" aria-label="Previous photo">&#10094;</button>
+    <figure>
+      <img src="" alt="">
+      <figcaption></figcaption>
+    </figure>
+    <button class="lb-nav lb-next" aria-label="Next photo">&#10095;</button>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><h4>Greenfield Public School</h4><p>Affiliated to CBSE. Quality education from Nursery to Class 12.</p></div>
+      <div><h4>Quick Links</h4><ul><li><a href="about.html">About Us</a></li><li><a href="academics.html">Academics</a></li><li><a href="admissions.html">Admissions</a></li><li><a href="gallery.html">Gallery</a></li></ul></div>
+      <div><h4>Useful Links</h4><ul><li><a href="#">Parent Portal</a></li><li><a href="#">Student Login</a></li><li><a href="contact.html">Downloads</a></li><li><a href="contact.html">Careers</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li>📍 Kamat, Amalia, Chakulia, Uttar Dinajpur, West Bengal, 733208</li><li>📞 +91 81709 92553</li><li>✉️ irfanraza28792@gmail.com</li></ul></div>
+    </div>
+
+    <div class="copyright">&copy; <span id="year"></span> Greenfield Public School. All rights reserved.</div>
+  </footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
